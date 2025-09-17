@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Petrol Consumption Tracker",
+  "description": "A dynamic application for drivers to monitor their petrol consumption. Log your fill-ups, track costs, and visualize your fuel efficiency over time with an interactive graph.",
+  "requestFramePermissions": []
+}
